@@ -1,0 +1,209 @@
+---
+import { skills } from '../data/content';
+---
+
+<section id="skills" class="py-20 px-6 bg-slate-50">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl md:text-5xl font-bold text-slate-800 mb-4">Skills & Capabilities</h2>
+    <p class="text-lg text-slate-600 mb-12">
+      From idea to product: the full 0→1 journey
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- User Research & Product -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">
+          {skills.organizedByJourney.userResearch.title}
+        </h3>
+        <ul class="space-y-2 mb-4">
+          {skills.organizedByJourney.userResearch.capabilities.map((capability) => (
+            <li class="text-slate-600 flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              <span>{capability}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="text-sm text-slate-500 italic">
+          {skills.organizedByJourney.userResearch.evidence}
+        </p>
+      </div>
+
+      <!-- Product Design -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">
+          {skills.organizedByJourney.design.title}
+        </h3>
+        <ul class="space-y-2 mb-4">
+          {skills.organizedByJourney.design.capabilities.map((capability) => (
+            <li class="text-slate-600 flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              <span>{capability}</span>
+            </li>
+          ))}
+        </ul>
+        <div class="flex flex-wrap gap-2 mb-4">
+          {skills.organizedByJourney.design.tools.map((tool) => (
+            <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs font-mono rounded">
+              {tool}
+            </span>
+          ))}
+        </div>
+        <p class="text-sm text-slate-500 italic">
+          {skills.organizedByJourney.design.evidence}
+        </p>
+      </div>
+
+      <!-- Full-Stack Development -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200 md:col-span-2">
+        <h3 class="text-2xl font-bold text-slate-800 mb-6">
+          {skills.organizedByJourney.development.title}
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-4">
+          <!-- Backend -->
+          <div>
+            <h4 class="text-lg font-semibold text-slate-700 mb-3">Backend</h4>
+            <div class="space-y-3">
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Languages</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.backend.languages.map((lang) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {lang}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Frameworks</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.backend.frameworks.map((fw) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {fw}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Databases</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.backend.databases.map((db) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {db}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Infrastructure</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.backend.infrastructure.map((infra) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {infra}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div>
+            <h4 class="text-lg font-semibold text-slate-700 mb-3">Frontend</h4>
+            <div class="space-y-3">
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Languages</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.frontend.languages.map((lang) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {lang}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Frameworks</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.frontend.frameworks.map((fw) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {fw}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">State</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.frontend.stateManagement.map((sm) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {sm}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Styling</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.frontend.styling.map((style) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {style}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Systems & Other -->
+          <div>
+            <h4 class="text-lg font-semibold text-slate-700 mb-3">Systems & Other</h4>
+            <div class="space-y-3">
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Systems</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.systems.areas.map((area) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {area}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-600 mb-1">Other</p>
+                <div class="flex flex-wrap gap-1">
+                  {skills.organizedByJourney.development.other.map((other) => (
+                    <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                      {other}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-sm text-slate-500 italic">
+          {skills.organizedByJourney.development.evidence}
+        </p>
+      </div>
+
+      <!-- Launch & Iteration -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200 md:col-span-2">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">
+          {skills.organizedByJourney.shipping.title}
+        </h3>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 mb-4">
+          {skills.organizedByJourney.shipping.capabilities.map((capability) => (
+            <li class="text-slate-600 flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              <span>{capability}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="text-sm text-slate-500 italic">
+          {skills.organizedByJourney.shipping.evidence}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

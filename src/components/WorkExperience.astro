@@ -1,0 +1,61 @@
+---
+import { workExperience } from '../data/content';
+---
+
+<section id="experience" class="py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl md:text-5xl font-bold text-slate-800 mb-4">Experience</h2>
+    <p class="text-lg text-slate-600 mb-12">
+      Professional context and teamwork
+    </p>
+
+    <div class="space-y-8">
+      {workExperience.map((job) => (
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200">
+          <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+            <div>
+              <h3 class="text-2xl font-bold text-slate-800">{job.company}</h3>
+              <p class="text-lg text-blue-500 font-medium">{job.role}</p>
+            </div>
+            <div class="text-slate-600 text-sm mt-2 md:mt-0 md:text-right">
+              <p class="font-medium">{job.period}</p>
+              <p>{job.location}</p>
+            </div>
+          </div>
+
+          <p class="text-slate-600 italic mb-4">{job.type}</p>
+
+          <ul class="space-y-2 mb-6">
+            {job.keyPoints.map((point: string) => (
+              <li class="text-slate-600 flex items-start gap-2">
+                <span class="text-blue-500 mt-1">→</span>
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+
+          {job.metrics && job.metrics.length > 0 && (
+            <div class="flex gap-6 mb-4">
+              {job.metrics.map((metric: any) => (
+                <div>
+                  <span class="text-xl font-bold text-green-500">{metric.value}</span>
+                  <span class="text-sm text-slate-500 ml-2">{metric.label}</span>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {job.technologies.length > 0 && (
+            <div class="flex flex-wrap gap-2">
+              {job.technologies.map((tech: string) => (
+                <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded">
+                  {tech}
+                </span>
+              ))}
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

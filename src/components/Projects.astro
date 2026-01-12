@@ -1,0 +1,19 @@
+---
+import { featuredProjects } from '../data/content';
+import ProjectCard from './ProjectCard.astro';
+---
+
+<section id="projects" class="py-20 px-6 bg-slate-50">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl md:text-5xl font-bold text-slate-800 mb-4">Projects</h2>
+    <p class="text-lg text-slate-600 mb-12">
+      Proof of 0→1 capability: from idea to working product
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {featuredProjects.map((project) => (
+        <ProjectCard project={project} />
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,51 @@
+---
+import { about } from '../data/content';
+---
+
+<section id="about" class="py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl md:text-5xl font-bold text-slate-800 mb-12">About</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Education -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">Education</h3>
+        <div class="space-y-2">
+          <p class="text-lg font-semibold text-blue-500">{about.education.institution}</p>
+          <p class="text-slate-700">{about.education.degree}</p>
+          <p class="text-slate-600">{about.education.status}</p>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">Languages</h3>
+        <ul class="space-y-2">
+          {about.languages.map((lang) => (
+            <li class="text-slate-600">
+              <span class="font-semibold text-slate-700">{lang.language}</span>
+              <span class="text-slate-500"> - {lang.proficiency}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Leadership -->
+      <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200 md:col-span-2">
+        <h3 class="text-2xl font-bold text-slate-800 mb-6">Leadership & Community</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {about.leadership.map((item) => (
+            <div>
+              <div class="mb-2">
+                <h4 class="text-lg font-bold text-slate-800">{item.organization}</h4>
+                <p class="text-blue-500 font-medium">{item.role}</p>
+                <p class="text-sm text-slate-600">{item.period}</p>
+              </div>
+              <p class="text-slate-600">{item.achievement}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
